@@ -1,0 +1,17 @@
+[Desktop Entry]
+Categories=Settings;System;
+Comment[en_US]=Auditd plugin to allow an app through FirewallD
+Comment=Auditd plugin to allow an app through FirewallD
+Exec=/usr/local/bin/audit_client
+GenericName[en_US]=
+GenericName=
+Icon=preferences-security-firewall
+Keywords=
+MimeType=
+Name[en_US]=Auditd firewall
+Name=Auditd firewall
+StartupNotify=false
+Terminal=false
+TerminalOptions=
+Type=Application
+Version=1.0
